@@ -1,0 +1,44 @@
+{
+  "mentor": "AM",
+  "source": "Weekly Profile Guide",
+  "version": "1.0",
+  "language": "English",
+  "lessons": {
+    "01_Overview": {
+      "id": "AM-001",
+      "category": "Overview"
+    },
+    "03_TGIF": {
+      "id": "AM-003",
+      "category": "TGIF"
+    },
+    "04_Change_In_State_Of_Delivery": {
+      "id": "AM-004",
+      "category": "Change In State Of Delivery"
+    },
+    "05_Daily_Profiles_Bias": {
+      "id": "AM-005",
+      "category": "Daily Profiles"
+    },
+    "06_Continuation_Trading": {
+      "id": "AM-006",
+      "category": "Continuation"
+    },
+    "07_Mechanical_Daily_Bias": {
+      "id": "AM-007",
+      "category": "Daily Bias"
+    },
+    "08_Consolidations": {
+      "id": "AM-008",
+      "category": "Consolidations"
+    },
+    "AM_BRAIN_V1": {
+      "id": "AM-000",
+      "category": "Brain"
+    },
+    "README": {
+      "id": "AM-999",
+      "category": "Documentation"
+    }
+  }
+}
